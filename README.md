@@ -11,9 +11,9 @@ Für alle Schulstufen, vom Kindergarten bis zur Sekundarstufe. Die Lehrperson ka
 1. Die App am Laptop öffnen und eine eigene Wortliste eingeben oder einfügen.
 2. Die gewünschten Spielarten (Zeichnen, Pantomime und/oder Erklären), die Zeit pro Runde, die Anzahl Spielfelder (8–64) und die Zahl der Gruppen (1–8) festlegen.
 3. Auf **Spiel starten** klicken. Der QR-Code enthält die Einstellungen und die Wortliste für die Kartenansicht. Das iPad öffnet diese Ansicht beim Scannen des QR-Links.
-4. Das Kind wählt auf dem iPad die Spielart, deren Symbol auf dem aktuellen Spielfeld steht, und deckt eine Karte auf. Die passende Aufgabe ist hervorgehoben. Bei einem unbekannten Wort kann das Kind eine neue Karte ziehen.
+4. Das Kind deckt auf dem iPad eine Karte auf. Für jede ausgewählte Spielart steht ein Begriff mit Symbol und Punktzahl auf der Karte. Das Kind schaut auf das Spielfeld und wählt selbst den passenden Begriff aus. Mit **Ich verstehe das Wort nicht** kann es eine neue Karte ziehen.
 5. Die Lehrperson startet am Laptop den Timer. Das Kind stellt den Begriff dar, zeichnet oder erklärt ihn. Die Gruppe versucht, den Begriff zu erraten.
-6. Bei einem richtig erratenen Begriff wählt die Lehrperson die auf der Karte angezeigte Punktzahl (3, 4 oder 5) und klickt auf **Richtig erraten**. Die Spielfigur rückt entsprechend viele Felder vor.
+6. Bei einem richtig erratenen Begriff wählt die Lehrperson die auf der Karte angezeigte Punktzahl (3, 4 oder 5) und klickt am Laptop auf **Richtig geraten**. Die Spielfigur rückt entsprechend viele Felder vor. Das Kind tippt ebenfalls auf **Richtig geraten** am iPad, um die Karte wieder zu verdecken. Das nächste Kind kann danach eine neue Karte aufdecken.
 7. Die Gruppen wechseln sich ab. Wer zuerst das Ziel erreicht, gewinnt.
 
 ## Inhalte anpassen
@@ -34,7 +34,7 @@ Zeit, Kategorien, Spielfeldgrösse und Gruppenanzahl lassen sich vor jeder Parti
 
 Die gesamte App befindet sich in einer einzelnen HTML-Datei. Sie benötigt keine Installation, keine externen Bibliotheken zur Laufzeit, keine Anmeldung und keine Datenbank.
 
-Die Kartenansicht auf dem iPad und die Spielfeldansicht am Laptop sind voneinander unabhängig. Die Kategorie wird am iPad entsprechend dem aktuellen Spielfeld gewählt. Die Lehrperson bedient die Punktevergabe und den Haupttimer am Laptop. Der optionale Timer auf dem iPad wird separat gestartet und ist nicht live synchronisiert.
+Die Kartenansicht auf dem iPad und die Spielfeldansicht am Laptop sind voneinander unabhängig. Am iPad werden alle gewählten Spielarten gleichwertig angezeigt – ohne Kategorienwahl, Hervorhebung oder Timer. Die Lehrperson bedient die Punktevergabe und den Timer ausschliesslich am Laptop. Die Geräte sind nicht live synchronisiert.
 
 Ist die App online veröffentlicht, erstellt sie einen QR-Link mit der Wortliste im URL-Fragment. Die Spielkonfiguration wird nicht an einen eigenen Server gesendet. Bei sehr langen Wortlisten kann stattdessen der erzeugte Link oder Spielcode kopiert werden. Beim lokalen Öffnen der HTML-Datei ohne Webadresse kann der Spielcode in der separat geöffneten Kartenansicht eingegeben werden.
 
